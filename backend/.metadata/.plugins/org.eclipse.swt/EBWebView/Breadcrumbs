@@ -1,0 +1,30 @@
+0:22:07 Memory Pressure: None
+0:22:17 Memory Pressure: Moderate
+0:22:27 Memory Pressure: None
+0:22:42 Memory Pressure: Moderate
+0:22:43 Tab2 StartNav36 #typed
+0:22:43 Tab2 FinishNav36
+0:22:43 Tab2 PageLoad
+0:22:52 Memory Pressure: Moderate
+0:23:02 Memory Pressure: Moderate
+0:23:12 Memory Pressure: Moderate
+0:23:16 Tab2 StartNav37 #typed
+0:23:16 Tab2 FinishNav37
+0:23:16 Tab2 PageLoad
+0:23:17 Tab2 StartNav38 #typed
+0:23:17 Tab2 FinishNav38
+0:23:17 Tab2 PageLoad
+0:23:22 Memory Pressure: Moderate
+0:23:32 Memory Pressure: Moderate
+0:23:42 Memory Pressure: Moderate
+0:23:45 Tab2 StartNav39 #typed
+0:23:45 Tab2 FinishNav39
+0:23:45 Tab2 PageLoad
+0:23:52 Memory Pressure: Moderate
+0:23:53 Tab2 StartNav40 #typed
+0:23:53 Tab2 FinishNav40
+0:23:53 Tab2 PageLoad
+0:24:02 Memory Pressure: Moderate
+0:24:12 Memory Pressure: Moderate
+0:24:22 Memory Pressure: Moderate
+0:24:29 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
